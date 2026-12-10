@@ -1,0 +1,87 @@
+{
+ "id": 1,
+ "claim_id": "CLM-001",
+ "policy_number": "",
+ "accident_date": "2026-12-05",
+ "location": "Maarif, Casablanca",
+ "description": "Collision au feu rouge, porte avant gauche enfoncée.\n\n--- Informations complementaires ---\nType de sinistre : Collision\nDegats sur le vehicule : oui (Porte avant gauche)\nAutres personnes impliquees : oui\nResponsabilite : Non, un tiers est responsable",
+ "status": "PROCESSING",
+ "created_at": "2026-12-10T20:01:17.500981Z",
+ "updated_at": "2026-12-10T20:01:17.583199Z",
+ "documents": [
+  {
+   "id": 1,
+   "doc_type": "CLAIM_FORM",
+   "file": "http://10.0.2.2:8000/media/claims/CLM-001/documents/2dff5cc13b33430a9d3afceedcdf5861_formulaire.pdf",
+   "original_name": "formulaire.pdf",
+   "extracted_data": {
+    "data": {
+     "accident_date": "2026-12-05",
+     "location": "Casablanca",
+     "accident_type": "collision",
+     "declared_damage": "left_front_door",
+     "declared_damages": [
+      "left_front_door"
+     ],
+     "policy_number": null,
+     "vehicle_plate": null
+    },
+    "meta": {
+     "source": "pdf_text",
+     "pages": 1,
+     "used_llm": false,
+     "is_valid": true,
+     "completeness": 1.0,
+     "missing_fields": [],
+     "warnings": []
+    }
+   },
+   "uploaded_at": "2026-12-10T20:01:17.532125Z"
+  },
+  {
+   "id": 2,
+   "doc_type": "INSURANCE_POLICY",
+   "file": "http://10.0.2.2:8000/media/claims/CLM-001/documents/2e4681d519b44463a9275621fd5523ae_contrat.pdf",
+   "original_name": "contrat.pdf",
+   "extracted_data": {
+    "data": {
+     "accident_date": null,
+     "location": null,
+     "accident_type": "collision",
+     "declared_damage": null,
+     "declared_damages": [],
+     "policy_number": null,
+     "vehicle_plate": null
+    },
+    "meta": {
+     "source": "pdf_text",
+     "pages": 1,
+     "used_llm": false,
+     "is_valid": false,
+     "completeness": 0.25,
+     "missing_fields": [
+      "accident_date",
+      "location",
+      "declared_damage"
+     ],
+     "warnings": [
+      "missing_field:accident_date",
+      "missing_field:location",
+      "missing_field:declared_damage"
+     ]
+    }
+   },
+   "uploaded_at": "2026-12-10T20:01:17.540219Z"
+  }
+ ],
+ "images": [
+  {
+   "id": 1,
+   "image": "http://10.0.2.2:8000/media/claims/CLM-001/images/b7f7b22fdde5490d81579f4bcca2639d_photo.jpg",
+   "annotated_image": null,
+   "detections": null,
+   "uploaded_at": "2026-12-10T20:01:17.571604Z"
+  }
+ ],
+ "missing_documents": []
+}

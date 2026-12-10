@@ -1,0 +1,25 @@
+
+Django>=5.0
+djangorestframework>=3.15
+django-cors-headers>=4.3
+Pillow>=10.0
+psycopg2-binary>=2.9
+
+# Module 2 : Document Intelligence
+pymupdf>=1.24
+pytesseract>=0.3.10
+
+# Module 4 : Insurance Policy Analysis (RAG)
+sentence-transformers>=3.0
+faiss-cpu>=1.8.0
+numpy>=1.26
+python-dotenv>=1.0
+
+# LLM : Google Gemini
+google-genai>=1.0.0
+
+# Module 3 : Vehicle Damage Detection
+ultralytics>=8.3
+
+# Module 7 : Reporting (PDF)
+reportlab>=4.0

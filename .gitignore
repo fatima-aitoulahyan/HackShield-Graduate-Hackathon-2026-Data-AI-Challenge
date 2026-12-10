@@ -1,13 +1,70 @@
+# ==========================================
+# 1. RÈGLES EXISTANTES & PROJET HACKATHON
+# ==========================================
 .env
 .env.*
 !.env.example
-__pycache__/
-.pytest_cache/
-.next/
-node_modules/
-data/raw/
 *.log
+data/raw/
 participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+
+# ==========================================
+# 2. IDE & SYSTÈME (JetBrains / Windows / macOS)
+# ==========================================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 3. PYTHON & AI SERVICES (PyTorch / YOLO / RAG)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Index vectoriels & sorties d'entraînement IA
+.policy_index/
+runs/
+# Décommentez la ligne suivante si vous ne voulez pas versionner les gros poids de modèles (.pt)
+# *.pt
+
+# ==========================================
+# 4. BACKEND (Django)
+# ==========================================
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# ==========================================
+# 5. FRONTEND / MOBILE APP (Flutter & Dart)
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.packages
+build/
+**/android/.gradle/
+**/android/local.properties
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# ==========================================
+# 6. FRONTEND WEB (Node / Next.js - au cas où)
+# ==========================================
+.next/
+node_modules/
+out/
+dist/*.pt

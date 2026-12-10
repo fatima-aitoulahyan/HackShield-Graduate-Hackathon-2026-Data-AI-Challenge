@@ -1,0 +1,12 @@
+PyMuPDF
+Pillow
+pytesseract
+anthropic
+pymupdf>=1.24
+faiss-cpu>=1.8
+numpy
+pydantic>=2
+anthropic>=0.40
+sentence-transformers>=3.0
+pytest
+reportlab
