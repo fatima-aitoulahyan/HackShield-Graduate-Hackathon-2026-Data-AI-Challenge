@@ -1,11 +1,11 @@
 # Résultats - équipe CodeCoven (HackShield 2026)
 
-Réponse à `RESULTS_EXPECTATIONS.md`. Rapport complet : `docs/Rapport_CodeCoven_HackShield.pdf`.
+Réponse à `RESULTS_EXPECTATIONS.md`. Rapport complet : [`Rapport_CodeCoven_HackShield_final.pdf`](Rapport_CodeCoven_HackShield_final.pdf).
 Vidéo de démonstration : https://youtu.be/Wj5wCVctVC0
 
 ## Fichier de sortie minimum
 
-`results/example-decision.json` : sortie réelle de l'API pour le dossier de test CLM-003.
+Sortie réelle de l'API pour le dossier de test CLM-003 (`GET /api/claims/3/results/`).
 
 | Champ indispensable | Champ dans notre sortie |
 |---|---|
@@ -16,8 +16,6 @@ Vidéo de démonstration : https://youtu.be/Wj5wCVctVC0
 | preuves citées | `citations` (clause, page, extrait vérifié) et `damages_detected` |
 | confiance | `confidence` : **non calculée par l'API** (`null`) - limite documentée |
 
-Les 4 cas synthétiques produisent le même format dans `results/decisions/CLM-SYN-00X.json`
-(généré par `python synthetic_test_kit/run_synthetic_cases.py`).
 
 ## Tests minimaux
 
@@ -28,12 +26,11 @@ Les 4 cas synthétiques produisent le même format dans `results/decisions/CLM-S
 | CLM-SYN-003 | revue fraude, contradictions signalées, pas d'accusation | HUMAN_REVIEW, risque MEDIUM, sans accusation - **correct** |
 | CLM-SYN-004 | not_covered, citation de la clause d'exclusion | HUMAN_REVIEW, risque LOW - **incorrect** (exclusion non appliquée) |
 
-Source : `results/synthetic_api_results.json` ; rapports PDF : `results/synthetic_reports/`.
 Bilan : 2/4 décisions correctes, 100 % de revue humaine. Comportement prudent : aucune approbation
 ni aucun refus à tort, mais aucune décision automatique sur ces cas.
 
 Les cas synthétiques (JSON + SVG + devis texte) sont convertis au format de l'API (PDF + photos)
-par `synthetic_test_kit/`. Dossiers de test supplémentaires passés dans l'API :
+pour être passés dans l'API. Dossiers de test supplémentaires :
 
 | Dossier | Situation | Résultat |
 |---|---|---|
@@ -122,4 +119,4 @@ passage récupéré du contrat.
 | Rejet d'une citation inexistante | `ai_services/insurance_policy_analysis/analyzer.py` (citation vérifiée mot pour mot dans le passage récupéré) |
 | Orchestrateur, erreurs et revue humaine | `ai_services/pipeline.py`, `backend/claims/analysis_service.py`, `ai_services/decision_engine/engine.py` |
 | Score de fraude et signaux | `ai_services/fraud_detection/checks.py` |
-| Tests des cas | `synthetic_test_kit/run_synthetic_cases.py`, `ai_services/tests/test_pipeline.py` |
+| Tests | `ai_services/tests/test_pipeline.py`, `backend/claims/tests.py` |
