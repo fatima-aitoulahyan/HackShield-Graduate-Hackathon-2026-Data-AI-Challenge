@@ -212,10 +212,10 @@ cd hackshield_app && flutter analyze && flutter test
 | Extraction de documents (OCR + règles + secours LLM) | ✅ |
 | Analyse du contrat par RAG (module autonome) | ✅ module · 🔧 branchement à l'API |
 | Détection de dégâts YOLOv8 (modèle entraîné) | ✅ modèle · 🔧 branchement à l'API |
-| Décision finale automatique (`APPROVED` / `REJECTED` / `MANUAL_REVIEW`) | 🔧 à faire |
-| Détection de fraude (cohérence déclaration / documents / photos) | 🔧 à faire |
-| Rapport justificatif PDF | 🔧 à faire |
-| Authentification | 🔧 à faire |
+| Décision finale automatique (`APPROVED` / `REJECTED` / `MANUAL_REVIEW`) | 🔧 ✅ |
+| Détection de fraude (cohérence déclaration / documents / photos) | 🔧 ✅ |
+| Rapport justificatif PDF | 🔧 ✅ |
+| Authentification | 🔧 ✅ |
 
 Tant que la décision n'est pas branchée, un dossier soumis reste en `PROCESSING` et l'application l'indique clairement plutôt que d'afficher un résultat inventé.
 
