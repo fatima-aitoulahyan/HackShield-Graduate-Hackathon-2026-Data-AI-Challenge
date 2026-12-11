@@ -3,6 +3,8 @@
 > **Graduate Hackathon 2026 — Data & AI Challenge**
 > Une application mobile + une API + des modules d'IA qui lisent les documents d'un sinistre, analysent les photos du véhicule, vérifient le contrat d'assurance et préparent une décision **explicable**.
 
+**📄 Livrables :** [Rapport PDF](Rapport_CodeCoven_HackShield_final.pdf) · [Résultats et métriques (RESULTS.md)](RESULTS.md) · [Vidéo de démonstration](https://youtu.be/Wj5wCVctVC0)
+
 ---
 
 ## 📌 Le problème
@@ -235,7 +237,15 @@ Tant que la décision n'est pas branchée, un dossier soumis reste en `PROCESSIN
 - Servir les fichiers médias hors de Django.
 
 
- 🎥 Démonstration du projet
+## 📊 Rapport et résultats
+
+| Livrable | Emplacement |
+|---|---|
+| Rapport final (PDF) | [`Rapport_CodeCoven_HackShield_final.pdf`](Rapport_CodeCoven_HackShield_final.pdf) |
+| Résultats et métriques (format `RESULTS_EXPECTATIONS.md`) | [`RESULTS.md`](RESULTS.md) |
+
+
+## 🎥 Démonstration du projet
 
 Découvrez HackShield en vidéo : présentation de l'application mobile, du backend et des fonctionnalités d'intelligence artificielle.
 
